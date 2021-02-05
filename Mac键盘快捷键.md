@@ -29,6 +29,8 @@
 - **Command-减号 (-)**：缩小所选项。
 - **Shift-Command-加号 (+)**：放大所选项。
 - **Shift-Command–问号 (?)**：打开“帮助”菜单。
+- **shift-option-c**:复制格式
+- **shift-option-v**:粘贴格式
 
 ### 系统操作
 - **访达—前往（option）**：打开资源库
